@@ -1,13 +1,14 @@
 [package]
-name = "gpui-component-macros"
+name = "gpui-component-macros-uo"
 description = "Macros for GPUI Component."
-version = "0.5.1"
+version = "1.17.0-pre"
 license = "Apache-2.0"
 publish = true
 edition.workspace = true
 
 [lib]
 proc-macro = true
+name = "gpui_component_macros"
 
 [lints]
 workspace = true

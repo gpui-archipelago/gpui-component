@@ -2,21 +2,22 @@
 description = "UI components for building fantastic desktop application by using GPUI."
 keywords = ["desktop", "gpui", "shadcn", "ui", "uikit"]
 license = "Apache-2.0"
-name = "gpui-component"
+name = "gpui-component-uo"
 documentation = "https://docs.rs/gpui-component"
 homepage = "https://longbridge.github.io/gpui-component"
-repository = "https://github.com/longbridge/gpui-component"
+repository = "https://github.com/gpui-archipelago/gpui-component"
 readme = "../../README.md"
-version = "0.5.2"
+version = "1.17.0-pre"
 publish = true
 edition.workspace = true
 
 [lib]
+name = "gpui_component"
 doctest = false
 
 [features]
 decimal = ["dep:rust_decimal"]
-inspector = ["gpui_macros/inspector", "gpui/inspector", "gpui-base/inspector"]
+inspector = ["gpui-base/inspector"]
 tree-sitter = ["dep:tree-sitter", "dep:tree-sitter-json"]
 
 # For syntax highlighting in Markdown and CodeEditor.
@@ -96,7 +97,7 @@ tree-sitter-zig = ["tree-sitter", "dep:tree-sitter-zig"]
 
 [dependencies]
 anyhow.workspace = true
-gpui = { workspace = true }
+gpui.workspace = true
 gpui_macros.workspace = true
 gpui-base.workspace = true
 gpui-component-macros = { workspace = true }

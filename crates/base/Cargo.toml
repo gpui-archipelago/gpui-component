@@ -2,24 +2,25 @@
 description = "Behavior, interaction, and infrastructure foundations for GPUI applications."
 keywords = ["desktop", "gpui", "ui", "foundation"]
 license = "Apache-2.0"
-name = "gpui-base"
+name = "gpui-base-uo"
 default-run = "components"
-repository = "https://github.com/longbridge/gpui-component"
+repository = "https://github.com/gpui-archipelago/gpui-component"
 homepage = "https://longbridge.github.io/gpui-component"
 documentation = "https://docs.rs/gpui-base"
-version = "0.5.2"
-publish = false
+version = "1.17.0-pre"
+publish = true
 edition.workspace = true
 
 [lib]
 doctest = false
+name = "gpui_base"
 
 [[bench]]
 name = "motion"
 harness = false
 
 [features]
-inspector = ["gpui_macros/inspector", "gpui/inspector"]
+inspector = []
 
 [dependencies]
 anyhow.workspace = true

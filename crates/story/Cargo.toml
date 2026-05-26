@@ -5,7 +5,7 @@ publish = false
 edition.workspace = true
 
 [features]
-inspector = ["gpui-component/inspector"]
+inspector = []
 tree-sitter = ["gpui-component/tree-sitter-languages"]
 test-support = ["gpui/test-support"]
 default = ["tree-sitter"]
