@@ -15,7 +15,7 @@ edition.workspace = true
 doctest = false
 
 [features]
-inspector = ["gpui_macros/inspector", "gpui/inspector"]
+inspector = []
 
 [dependencies]
 anyhow.workspace = true

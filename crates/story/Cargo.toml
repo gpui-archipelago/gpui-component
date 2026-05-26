@@ -5,7 +5,7 @@ publish = false
 edition.workspace = true
 
 [features]
-inspector = ["gpui-component/inspector"]
+inspector = []
 tree-sitter = ["gpui-component/tree-sitter-languages"]
 default = ["tree-sitter"]
 
@@ -36,7 +36,7 @@ dirs = "6.0.0"
 
 # Native-only dependencies (not available on WASM)
 [target.'cfg(not(target_family = "wasm"))'.dependencies]
-reqwest_client.workspace = true
+reqwest-client-gpui-unofficial.workspace = true
 smol.workspace = true
 tree-sitter-navi = "0.2.3"
 color-lsp = "0.2.0"

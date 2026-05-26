@@ -40,13 +40,13 @@ gpui-component-assets = { path = "crates/assets", version = "0.5.1" }
 gpui-fps = { path = "crates/fps", version = "0.1.0" }
 story = { path = "crates/story" }
 
-gpui = { version = "0.2.2", git = "https://github.com/zed-industries/zed", features = ["profiler"] }
-gpui_platform = { git = "https://github.com/zed-industries/zed", features = ["font-kit", "x11", "wayland", "runtime_shaders"] }
-gpui_web = { git = "https://github.com/zed-industries/zed" }
-gpui_macros = { version = "0.1.0", git = "https://github.com/zed-industries/zed" }
-reqwest_client = { git = "https://github.com/zed-industries/zed" }
+gpui = { package = "gpui-unofficial", version = "1.17.0-pre", features = ["profiler"] }
+gpui_platform = { package = "gpui-platform-gpui-unofficial", version = "1.17.0-pre", features = ["font-kit", "x11", "wayland", "runtime_shaders"] }
+gpui_web = { version = "1.17.0-pre", package = "gpui-web-gpui-unofficial" }
+gpui_macros = { version = "1.17.0-pre", package = "gpui-macros-gpui-unofficial" }
+reqwest-client-gpui-unofficial = "1.17.0-pre"
+http-client-gpui-unofficial = "1.17.0-pre"
 sum-tree = { version = "0.2.0", package = "zed-sum-tree" }
-# reqwest = { version = "0.12.15-zed", package = "zed-reqwest" }
 reqwest = { git = "https://github.com/zed-industries/reqwest.git", rev = "c15662463bda39148ba154100dd44d3fba5873a4", default-features = false, features = [
     "charset",
     "http2",
