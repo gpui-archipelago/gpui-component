@@ -2,12 +2,12 @@
 description = "Behavior, interaction, and infrastructure foundations for GPUI applications."
 keywords = ["desktop", "gpui", "ui", "foundation"]
 license = "Apache-2.0"
-name = "gpui-base"
+name = "gpui-base-uo"
 default-run = "components"
-repository = "https://github.com/longbridge/gpui-component"
+repository = "https://github.com/gpui-archipelago/gpui-component"
 homepage = "https://longbridge.github.io/gpui-component"
 documentation = "https://docs.rs/gpui-base"
-version = "0.5.2"
+version = "1.17.0-pre"
 publish = false
 edition.workspace = true
 

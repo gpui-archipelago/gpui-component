@@ -196,7 +196,7 @@ name = "app_assets"
 version = "0.5.1"
 dependencies = [
  "anyhow",
- "gpui-component",
+ "gpui-component-uo",
  "gpui-platform-gpui-unofficial",
  "gpui-unofficial",
  "rust-embed",
@@ -1782,8 +1782,8 @@ name = "dialog_overlay"
 version = "0.5.1"
 dependencies = [
  "anyhow",
- "gpui-component",
- "gpui-component-assets",
+ "gpui-component-assets-uo",
+ "gpui-component-uo",
  "gpui-platform-gpui-unofficial",
  "gpui-unofficial",
 ]
@@ -2307,7 +2307,7 @@ name = "focus_trap"
 version = "0.5.0"
 dependencies = [
  "anyhow",
- "gpui-component",
+ "gpui-component-uo",
  "gpui-platform-gpui-unofficial",
  "gpui-unofficial",
 ]
@@ -2396,7 +2396,7 @@ dependencies = [
 name = "fps_monitor"
 version = "0.1.0"
 dependencies = [
- "gpui-fps",
+ "gpui-fps-uo",
  "gpui-platform-gpui-unofficial",
  "gpui-unofficial",
 ]
@@ -2959,8 +2959,23 @@ dependencies = [
 ]
 
 [[package]]
-name = "gpui-base"
+name = "gpui-base-examples-wasm"
 version = "0.5.2"
+dependencies = [
+ "console_error_panic_hook",
+ "console_log",
+ "gpui-base-uo",
+ "gpui-platform-gpui-unofficial",
+ "gpui-unofficial",
+ "log",
+ "syntect",
+ "tracing-wasm",
+ "wasm-bindgen",
+]
+
+[[package]]
+name = "gpui-base-uo"
+version = "1.17.0-pre"
 dependencies = [
  "aho-corasick",
  "anyhow",
@@ -2991,32 +3006,92 @@ dependencies = [
 ]
 
 [[package]]
-name = "gpui-base-examples-wasm"
-version = "0.5.2"
+name = "gpui-component-assets-uo"
+version = "1.17.0-pre"
+dependencies = [
+ "anyhow",
+ "gpui-unofficial",
+ "log",
+ "rust-embed",
+ "wasm-bindgen",
+ "wasm-bindgen-futures",
+ "zed-reqwest 0.12.15-zed (git+https://github.com/zed-industries/reqwest.git?rev=c15662463bda39148ba154100dd44d3fba5873a4)",
+]
+
+[[package]]
+name = "gpui-component-macros-uo"
+version = "1.17.0-pre"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 2.0.117",
+]
+
+[[package]]
+name = "gpui-component-story"
+version = "0.5.1"
+dependencies = [
+ "anyhow",
+ "async-channel",
+ "autocorrect",
+ "chrono",
+ "color-lsp",
+ "csv",
+ "dirs 6.0.0",
+ "fake",
+ "getrandom 0.2.17",
+ "gpui-base-uo",
+ "gpui-component-assets-uo",
+ "gpui-component-uo",
+ "gpui-fps-uo",
+ "gpui-platform-gpui-unofficial",
+ "gpui-unofficial",
+ "gpui-web-gpui-unofficial",
+ "gtk",
+ "itertools 0.14.0",
+ "lsp-types 0.97.0",
+ "rand 0.8.6",
+ "regex",
+ "reqwest-client-gpui-unofficial",
+ "rust-i18n",
+ "serde",
+ "serde_json",
+ "smol",
+ "syntect",
+ "tracing",
+ "tracing-subscriber",
+ "tree-sitter-navi",
+ "unindent",
+]
+
+[[package]]
+name = "gpui-component-story-web"
+version = "0.5.1"
 dependencies = [
  "console_error_panic_hook",
  "console_log",
- "gpui-base",
+ "gpui-component-assets-uo",
+ "gpui-component-story",
+ "gpui-component-uo",
  "gpui-platform-gpui-unofficial",
  "gpui-unofficial",
  "log",
- "syntect",
  "tracing-wasm",
  "wasm-bindgen",
 ]
 
 [[package]]
-name = "gpui-component"
-version = "0.5.2"
+name = "gpui-component-uo"
+version = "1.17.0-pre"
 dependencies = [
  "anyhow",
  "chrono",
  "core-text",
  "enum-iterator",
  "futures",
- "gpui-base",
- "gpui-component-assets",
- "gpui-component-macros",
+ "gpui-base-uo",
+ "gpui-component-assets-uo",
+ "gpui-component-macros-uo",
  "gpui-macros-gpui-unofficial",
  "gpui-unofficial",
  "html5ever 0.27.0",
@@ -3087,83 +3162,8 @@ dependencies = [
 ]
 
 [[package]]
-name = "gpui-component-assets"
-version = "0.5.1"
-dependencies = [
- "anyhow",
- "gpui-unofficial",
- "log",
- "rust-embed",
- "wasm-bindgen",
- "wasm-bindgen-futures",
- "zed-reqwest 0.12.15-zed (git+https://github.com/zed-industries/reqwest.git?rev=c15662463bda39148ba154100dd44d3fba5873a4)",
-]
-
-[[package]]
-name = "gpui-component-macros"
-version = "0.5.1"
-dependencies = [
- "proc-macro2",
- "quote",
- "syn 2.0.117",
-]
-
-[[package]]
-name = "gpui-component-story"
-version = "0.5.1"
-dependencies = [
- "anyhow",
- "async-channel",
- "autocorrect",
- "chrono",
- "color-lsp",
- "csv",
- "dirs 6.0.0",
- "fake",
- "getrandom 0.2.17",
- "gpui-base",
- "gpui-component",
- "gpui-component-assets",
- "gpui-fps",
- "gpui-platform-gpui-unofficial",
- "gpui-unofficial",
- "gpui-web-gpui-unofficial",
- "gtk",
- "itertools 0.14.0",
- "lsp-types 0.97.0",
- "rand 0.8.6",
- "regex",
- "reqwest-client-gpui-unofficial",
- "rust-i18n",
- "serde",
- "serde_json",
- "smol",
- "syntect",
- "tracing",
- "tracing-subscriber",
- "tree-sitter-navi",
- "unindent",
-]
-
-[[package]]
-name = "gpui-component-story-web"
-version = "0.5.1"
-dependencies = [
- "console_error_panic_hook",
- "console_log",
- "gpui-component",
- "gpui-component-assets",
- "gpui-component-story",
- "gpui-platform-gpui-unofficial",
- "gpui-unofficial",
- "log",
- "tracing-wasm",
- "wasm-bindgen",
-]
-
-[[package]]
-name = "gpui-fps"
-version = "0.1.0"
+name = "gpui-fps-uo"
+version = "1.17.0-pre"
 dependencies = [
  "gpui-unofficial",
  "instant",
@@ -3690,7 +3690,7 @@ name = "hello_world"
 version = "0.5.1"
 dependencies = [
  "anyhow",
- "gpui-component",
+ "gpui-component-uo",
  "gpui-platform-gpui-unofficial",
  "gpui-unofficial",
 ]
@@ -4155,8 +4155,8 @@ name = "input"
 version = "0.5.1"
 dependencies = [
  "anyhow",
- "gpui-component",
- "gpui-component-assets",
+ "gpui-component-assets-uo",
+ "gpui-component-uo",
  "gpui-platform-gpui-unofficial",
  "gpui-unofficial",
 ]
@@ -4771,8 +4771,8 @@ dependencies = [
 name = "markdown_table"
 version = "0.5.1"
 dependencies = [
- "gpui-component",
- "gpui-component-assets",
+ "gpui-component-assets-uo",
+ "gpui-component-uo",
  "gpui-platform-gpui-unofficial",
  "gpui-unofficial",
 ]
@@ -7007,7 +7007,7 @@ dependencies = [
 name = "root_borderless"
 version = "0.5.1"
 dependencies = [
- "gpui-component",
+ "gpui-component-uo",
  "gpui-platform-gpui-unofficial",
  "gpui-unofficial",
 ]
@@ -7661,8 +7661,8 @@ name = "sidebar"
 version = "0.5.1"
 dependencies = [
  "anyhow",
- "gpui-component",
- "gpui-component-assets",
+ "gpui-component-assets-uo",
+ "gpui-component-uo",
  "gpui-platform-gpui-unofficial",
  "gpui-unofficial",
 ]
@@ -8236,8 +8236,8 @@ dependencies = [
  "anyhow",
  "battery",
  "core-foundation 0.10.0",
- "gpui-component",
- "gpui-component-assets",
+ "gpui-component-assets-uo",
+ "gpui-component-uo",
  "gpui-platform-gpui-unofficial",
  "gpui-unofficial",
  "metal",
@@ -8250,7 +8250,7 @@ dependencies = [
 name = "table_in_scrollable"
 version = "0.5.1"
 dependencies = [
- "gpui-component",
+ "gpui-component-uo",
  "gpui-platform-gpui-unofficial",
  "gpui-unofficial",
 ]
@@ -8351,8 +8351,8 @@ name = "text_selection"
 version = "0.5.1"
 dependencies = [
  "anyhow",
- "gpui-component",
- "gpui-component-assets",
+ "gpui-component-assets-uo",
+ "gpui-component-uo",
  "gpui-platform-gpui-unofficial",
  "gpui-unofficial",
 ]
@@ -8691,7 +8691,7 @@ name = "tooltip_top_edge"
 version = "0.5.1"
 dependencies = [
  "anyhow",
- "gpui-component",
+ "gpui-component-uo",
  "gpui-platform-gpui-unofficial",
  "gpui-unofficial",
 ]
@@ -9934,7 +9934,7 @@ name = "webview"
 version = "0.5.0"
 dependencies = [
  "anyhow",
- "gpui-component",
+ "gpui-component-uo",
  "gpui-platform-gpui-unofficial",
  "gpui-unofficial",
  "gpui-wry",
@@ -10211,8 +10211,8 @@ name = "window_title"
 version = "0.5.1"
 dependencies = [
  "anyhow",
- "gpui-component",
- "gpui-component-assets",
+ "gpui-component-assets-uo",
+ "gpui-component-uo",
  "gpui-platform-gpui-unofficial",
  "gpui-unofficial",
 ]

@@ -2,12 +2,12 @@
 description = "UI components for building fantastic desktop application by using GPUI."
 keywords = ["desktop", "gpui", "shadcn", "ui", "uikit"]
 license = "Apache-2.0"
-name = "gpui-component"
+name = "gpui-component-uo"
 documentation = "https://docs.rs/gpui-component"
 homepage = "https://longbridge.github.io/gpui-component"
-repository = "https://github.com/longbridge/gpui-component"
+repository = "https://github.com/gpui-archipelago/gpui-component"
 readme = "../../README.md"
-version = "0.5.2"
+version = "1.17.0-pre"
 publish = true
 edition.workspace = true
 

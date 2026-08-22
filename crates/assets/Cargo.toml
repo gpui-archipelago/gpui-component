@@ -1,15 +1,15 @@
 [package]
-name = "gpui-component-assets"
+name = "gpui-component-assets-uo"
 description = "Default bundled assets for GPUI Component."
 keywords = ["desktop", "gpui", "shadcn", "ui", "uikit"]
 license = "Apache-2.0"
 documentation = "https://docs.rs/gpui-component"
 homepage = "https://longbridge.github.io/gpui-component"
-repository = "https://github.com/longbridge/gpui-component"
+repository = "https://github.com/gpui-archipelago/gpui-component"
 readme = "README.md"
 edition.workspace = true
 publish = true
-version = "0.5.1"
+version = "1.17.0-pre"
 
 # `links` is the documented cargo mechanism for sharing build-time metadata
 # across the dep graph: every dependent (regular OR build-dep) receives the
