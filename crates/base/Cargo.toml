@@ -8,7 +8,7 @@ repository = "https://github.com/gpui-archipelago/gpui-component"
 homepage = "https://longbridge.github.io/gpui-component"
 documentation = "https://docs.rs/gpui-base"
 version = "1.17.0-pre"
-publish = false
+publish = true
 edition.workspace = true
 
 [lib]
