@@ -25,6 +25,7 @@ links = "gpui-component-default-icons"
 
 [lib]
 doctest = false
+name = "gpui_component_assets"
 
 [dependencies]
 anyhow.workspace = true

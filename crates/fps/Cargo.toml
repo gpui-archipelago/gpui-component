@@ -13,6 +13,7 @@ version = "1.17.0-pre"
 
 [lib]
 doctest = false
+name = "gpui_fps"
 
 [dependencies]
 gpui.workspace = true

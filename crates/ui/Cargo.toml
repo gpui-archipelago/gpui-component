@@ -12,6 +12,7 @@ publish = true
 edition.workspace = true
 
 [lib]
+name = "gpui_component"
 doctest = false
 
 [features]

@@ -13,6 +13,7 @@ edition.workspace = true
 
 [lib]
 doctest = false
+name = "gpui_base"
 
 [features]
 inspector = []

@@ -1,5 +1,5 @@
 [package]
-name = "gpui-wry"
+name = "gpui-wry-uo"
 description = "WebView support for GPUI, based on Wry."
 keywords = ["webview", "gpui","wry"]
 license = "Apache-2.0"
@@ -9,13 +9,14 @@ repository = "https://github.com/longbridge/gpui-component/tree/main/crates/webv
 readme = "README.md"
 edition.workspace = true
 publish = true
-version = "0.5.0"
+version = "1.17.0-pre"
 
 [features]
 inspector = ["wry/devtools"]
 
 [lib]
 doctest = false
+name = "gpui_wry"
 
 [dependencies]
 anyhow.workspace = true
