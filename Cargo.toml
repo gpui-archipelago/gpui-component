@@ -36,20 +36,20 @@ publish = false
 edition = "2024"
 
 [workspace.dependencies]
-gpui-component = { package = "gpui-component-uo", path = "crates/ui", version = "1.17.0-pre" }
-gpui-base = { package = "gpui-base-uo", path = "crates/base", version = "1.17.0-pre" }
-gpui-component-macros = { package = "gpui-component-macros-uo", path = "crates/macros", version = "1.17.0-pre" }
-gpui-component-assets = { package = "gpui-component-assets-uo", path = "crates/assets", version = "1.17.0-pre" }
-gpui-fps = { package = "gpui-fps-uo", path = "crates/fps", version = "1.17.0-pre" }
-gpui-shell = { package = "gpui-shell-uo" path = "crates/shell", version = "1.17.0-pre" }
-gpui-component-shell = { package = "gpui-component-shell-uo", path = "crates/component-shell", version = "1.17.0-pre" }
-story = { path = "crates/story", version = "1.17.0-pre" }
+gpui-component = { package = "gpui-component-uo", path = "crates/ui", version = "1.19.0-pre" }
+gpui-base = { package = "gpui-base-uo", path = "crates/base", version = "1.19.0-pre" }
+gpui-component-macros = { package = "gpui-component-macros-uo", path = "crates/macros", version = "1.19.0-pre" }
+gpui-component-assets = { package = "gpui-component-assets-uo", path = "crates/assets", version = "1.19.0-pre" }
+gpui-fps = { package = "gpui-fps-uo", path = "crates/fps", version = "1.19.0-pre" }
+gpui-shell = { package = "gpui-shell-uo", path = "crates/shell", version = "1.19.0-pre" }
+gpui-component-shell = { package = "gpui-component-shell-uo", path = "crates/component-shell", version = "1.19.0-pre" }
+story = { path = "crates/story", version = "1.19.0-pre" }
 
-gpui = { package = "gpui-unofficial", version = "1.17.0-pre" }
-gpui_platform = { package = "gpui-platform-gpui-unofficial", version = "1.17.0-pre", features = ["font-kit", "x11", "wayland", "runtime_shaders"] }
-gpui_web = { version = "1.17.0-pre", package = "gpui-web-gpui-unofficial" }
-gpui_macros = { version = "1.17.0-pre", package = "gpui-macros-gpui-unofficial" }
-reqwest_client = { version = "1.17.0-pre", package = "reqwest-client-gpui-unofficial" }
+gpui = { package = "gpui-unofficial", version = "1.19.0-pre" }
+gpui_platform = { package = "gpui-platform-gpui-unofficial", version = "1.19.0-pre", features = ["font-kit", "x11", "wayland", "runtime_shaders"] }
+gpui_web = { version = "1.19.0-pre", package = "gpui-web-gpui-unofficial" }
+gpui_macros = { version = "1.19.0-pre", package = "gpui-macros-gpui-unofficial" }
+reqwest_client = { version = "1.19.0-pre", package = "reqwest-client-gpui-unofficial" }
 sum-tree = { version = "0.2.0", package = "zed-sum-tree" }
 reqwest = { git = "https://github.com/zed-industries/reqwest.git", rev = "c15662463bda39148ba154100dd44d3fba5873a4", default-features = false, features = [
     "charset",
