@@ -3975,7 +3975,7 @@ dependencies = [
 
 [[package]]
 name = "gpui-wry-uo"
-version = "1.17.0-pre"
+version = "1.19.0-pre"
 dependencies = [
  "anyhow",
  "gpui-unofficial",

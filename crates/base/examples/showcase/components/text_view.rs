@@ -3,7 +3,11 @@ use gpui_base::{TextView, TextViewStyle};
 use super::*;
 use crate::showcase::palette::ExamplePalette;
 
-pub const MARKDOWN: &str = include_str!("../../../../story/examples/fixtures/test.md");
+pub const MARKDOWN: &str = include_str!(concat!(
+    env!("CARGO_MANIFEST_DIR"),
+    "/../../../crates/story/examples/fixtures/test.md"
+));
+
 
 fn text_view_style(palette: ExamplePalette) -> TextViewStyle {
     let is_dark = palette.canvas == ExamplePalette::for_dark(true).canvas;
